@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — AI Visibility</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    color: #1a1a1a;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 { font-size: 2rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 40px; }
+  .updated { color: #6b6b6b; margin-top: 0; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; font-size: 0.9em; }
+  .box { background: #f6f6f7; border-radius: 8px; padding: 16px 20px; margin: 24px 0; }
+  a { color: #2563eb; }
+  footer { margin-top: 56px; color: #6b6b6b; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">AI Visibility for Shopify · Last updated 19 August 2026</p>
+
+<p>
+  AI Visibility ("the app") is operated by Yumnaz Ventures ("we", "us"). This
+  policy explains what the app accesses, what it stores, and what it does not.
+</p>
+
+<div class="box">
+  <strong>In short:</strong> we read your product data to score and improve it.
+  We record which AI assistant referred a visitor and which page they landed on.
+  We do not collect customer names, emails, phone numbers, addresses, IP
+  addresses, or order data.
+</div>
+
+<h2>What the app accesses</h2>
+<p>When you install AI Visibility, you grant it these Shopify permissions:</p>
+<ul>
+  <li><code>read_products</code>, <code>write_products</code> — to score your
+      product data and, when you press Apply, write improved titles,
+      descriptions, tags and product types back to your products.</li>
+  <li><code>write_content</code>, <code>write_online_store_navigation</code> —
+      to save buying guides as blog drafts and to publish an
+      <code>llms.txt</code> file at your store root.</li>
+  <li><code>write_pixels</code>, <code>read_customer_events</code> — only if you
+      turn on AI visit tracking, to record visits arriving from AI assistants.</li>
+</ul>
+
+<h2>What we store</h2>
+<ul>
+  <li><strong>Store details</strong> — your myshopify domain, brand name,
+      primary domain, currency and plan.</li>
+  <li><strong>Product data</strong> — titles, descriptions, tags, product types,
+      barcodes, image counts, prices and metafields, used to produce your score
+      and suggested improvements.</li>
+  <li><strong>Buying questions and scan results</strong> — the questions we
+      check against AI search, and which brands were named in the answers.</li>
+  <li><strong>Referral events</strong> — if you enable tracking: the referring
+      AI assistant (for example ChatGPT or Perplexity), the referring URL, the
+      landing page path, and a timestamp.</li>
+  <li><strong>Your email address</strong> — only if you opt in to the weekly
+      summary email.</li>
+</ul>
+
+<h2>What we do not store</h2>
+<ul>
+  <li>Customer names, email addresses, phone numbers or postal addresses.</li>
+  <li>IP addresses or device fingerprints.</li>
+  <li>Order, cart, checkout or payment data.</li>
+  <li>Anything that identifies an individual shopper.</li>
+</ul>
+<p>
+  The tracking pixel runs in Shopify's sandboxed environment and reads only the
+  referring domain and landing path. It cannot access the page contents, cookies
+  or customer session.
+</p>
+
+<h2>AI processing</h2>
+<p>
+  To generate scores, suggested product copy, buying questions and guides, we
+  send product information — titles, descriptions, tags, product types and
+  metafields — to Google's Gemini API. No customer data is ever sent to any AI
+  provider. Google processes this data as a service provider and does not use it
+  to train its models under the terms of the paid API.
+</p>
+<p>
+  Scans ask AI search engines publicly answerable buying questions about your
+  product category. These queries contain no data about you or your customers
+  beyond what is already public on your storefront.
+</p>
+
+<h2>Where data is held</h2>
+<p>
+  Data is stored in a PostgreSQL database hosted by Railway, encrypted at rest
+  and in transit. Access is limited to the developer operating the app, for
+  support and debugging only.
+</p>
+
+<h2>How long we keep it</h2>
+<ul>
+  <li>While the app is installed, we keep your data so your history, score
+      trends and applied changes remain available.</li>
+  <li>When you uninstall, your access tokens are deleted immediately and the
+      store is marked inactive.</li>
+  <li>Shopify sends a shop redaction request 48 hours after uninstall. On
+      receiving it we permanently delete all data for your store, including
+      product audits, questions, scan results, referral events and suggested
+      changes.</li>
+  <li>You can request deletion at any time by emailing us.</li>
+</ul>
+
+<h2>Changes we make to your store</h2>
+<p>
+  The app only writes to your store when you press a button. Every applied change
+  records the previous value so it can be undone from within the app. Buying
+  guides are always saved as unpublished drafts — nothing is made public without
+  your action.
+</p>
+
+<h2>Sharing</h2>
+<p>
+  We do not sell, rent or share your data. It is disclosed only to the service
+  providers required to run the app — Railway for hosting, Google for AI
+  processing, and Resend for the optional weekly email — and only to the extent
+  needed to provide those functions.
+</p>
+
+<h2>Your rights</h2>
+<p>
+  You may request a copy of your data, ask us to correct it, or ask us to delete
+  it. Email <a href="mailto:info@yumnaz.com">info@yumnaz.com</a> and we will
+  respond within 30 days.
+</p>
+<p>
+  The app implements Shopify's mandatory privacy webhooks
+  (<code>customers/data_request</code>, <code>customers/redact</code> and
+  <code>shop/redact</code>). Because we hold no customer personal data, customer
+  requests return no personal information.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Yumnaz Ventures<br>
+  <a href="mailto:info@yumnaz.com">info@yumnaz.com</a>
+</p>
+
+<footer>
+  If we change this policy we will update the date above and, for material
+  changes, notify installed merchants by email.
+</footer>
+
+</body>
+</html>
